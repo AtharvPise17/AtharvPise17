@@ -6,10 +6,8 @@ Java | Spring Boot | Hibernate | MySQL | HTML | CSS | JavaScript | React
 
 ## 🌐 Connect with Me
 
-[LinkedIn]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/atharv-pise-93ab90270))
-
-[Portfolio]([https://yourportfolio.com](https://atharv-portfolio-profile.netlify.app/))
-
+[LinkedIn]([https://linkedin.com/in/yourprofile])
+[Portfolio](https://atharv-portfolio-profile.netlify.app/)
 [Email](mailto:atharvpise16112001@gmail.com)
 
 ## 👨‍💻 About Me
