@@ -1,14 +1,6 @@
-# Hi 👋 I'm Atharv Pise
+<img width="1600" height="374" alt="WhatsApp Image 2026-07-21 at 1 21 11 AM" src="https://github.com/user-attachments/assets/bb96f806-edef-4794-b9e0-7554fdef7325" />
 
-### Full Stack Java Developer
-
-Java | Spring Boot | Hibernate | MySQL | HTML | CSS | JavaScript | React 
-
-## 🌐 Connect with Me
-
-[LinkedIn]([https://linkedin.com/in/yourprofile])
-[Portfolio](https://atharv-portfolio-profile.netlify.app/)
-[Email](mailto:atharvpise16112001@gmail.com)
+[LinkedIn](https://linkedin.com/in/yourprofile)     [Portfolio](https://atharv-portfolio-profile.netlify.app/)     [Email](mailto:atharvpise16112001@gmail.com)
 
 ## 👨‍💻 About Me
 
@@ -72,3 +64,5 @@ jobs:
 - GeeksforGeeks
 
 - ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AtharvPise17&theme=tokyo-night)
+- <img width="1600" height="374" alt="WhatsApp Image 2026-07-21 at 1 24 47 AM" src="https://github.com/user-attachments/assets/e57f02e0-c0b8-4711-851b-e39b07e51465" />
+
