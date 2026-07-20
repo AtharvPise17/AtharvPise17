@@ -2,15 +2,15 @@
 
 ### Full Stack Java Developer
 
-Java | Spring Boot | Hibernate | MySQL | HTML | CSS | JavaScript
+Java | Spring Boot | Hibernate | MySQL | HTML | CSS | JavaScript | React 
 
 ## 🌐 Connect with Me
 
-[LinkedIn](https://linkedin.com/in/yourprofile)
+[LinkedIn]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/atharv-pise-93ab90270))
 
-[Portfolio](https://yourportfolio.com)
+[Portfolio]([https://yourportfolio.com](https://atharv-portfolio-profile.netlify.app/))
 
-[Email](mailto:your@gmail.com)
+[Email](mailto:atharvpise16112001@gmail.com)
 
 ## 👨‍💻 About Me
 
@@ -18,7 +18,7 @@ Java | Spring Boot | Hibernate | MySQL | HTML | CSS | JavaScript
 - 💼 Full Stack Java Developer
 - 🌱 Learning Spring Boot & Microservices
 - 💻 Love Backend Development
-- 📫 Email: your@gmail.com
+- 📫 Email: atharvpise16112001@gmail.com
 
 - ## 🚀 Tech Stack
 
@@ -39,12 +39,12 @@ Java | Spring Boot | Hibernate | MySQL | HTML | CSS | JavaScript
 
 ## 📊 GitHub Stats
 
-![Atharv's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=tokyonight)
+![Atharv's GitHub stats](https://github-readme-stats.vercel.app/api?username=AtharvPise17&show_icons=true&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOURUSERNAME&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=AtharvPise17&theme=tokyonight)
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AtharvPise17&layout=compact&theme=tokyonight)
 
 name: Generate Snake
 
@@ -62,9 +62,9 @@ jobs:
           github_user_name: YOURUSERNAME
           outputs: dist/github-contribution-grid-snake.svg
           
-![](https://komarev.com/ghpvc/?username=YOURUSERNAME&color=blue)
+![](https://komarev.com/ghpvc/?username=AtharvPise17&color=blue)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=YOURUSERNAME&theme=onedark)]()
+[![trophy](https://github-profile-trophy.vercel.app/?username=AtharvPise17&theme=onedark)]()
 
 ## 💻 Coding Profiles
 
@@ -73,4 +73,4 @@ jobs:
 - CodeChef
 - GeeksforGeeks
 
-- ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOURUSERNAME&theme=tokyo-night)
+- ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AtharvPise17&theme=tokyo-night)
