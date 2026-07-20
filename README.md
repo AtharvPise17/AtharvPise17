@@ -59,7 +59,7 @@ jobs:
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: YOURUSERNAME
+          github_user_name: AtharvPise17
           outputs: dist/github-contribution-grid-snake.svg
           
 ![](https://komarev.com/ghpvc/?username=AtharvPise17&color=blue)
